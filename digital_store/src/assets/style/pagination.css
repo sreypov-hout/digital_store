@@ -1,0 +1,32 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  button {
+    padding: 5px 10px;
+    width: 30px;
+    height: 35px;
+    display: flex;
+    color: #e0e0e0;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: black;
+    cursor: pointer;
+  }
+  
+  button.active {
+    background-color: gray;
+    color: white;
+  }
+  
+  button:disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+  }
+  .space{
+    padding-left: 270px;
+  }
+  
